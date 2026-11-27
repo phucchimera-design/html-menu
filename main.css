@@ -1,0 +1,120 @@
+:root{
+    --color-primary:#8B9A6E;
+    --color-secondary:#F7F2EB;
+    --color-third:#EAE2D6;
+    --color-fourth:#EEEEEE;
+    --text: #2F332B;
+}
+body{
+    margin: 0;
+    font-family: Arial,sans-serif;
+    background: linear-gradient(var(--color-secondary),var(--color-primary));
+    color: var(--text);
+}
+.login-container{
+    width: 700px;
+    margin: 60px auto;
+    display: flex;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 5px 5px 15px;
+}
+.left{
+    width: 60%;
+    background-color: var(--color-secondary);
+    text-align: center;
+    padding: 30px 30px 0px;
+    box-sizing: border-box;
+}
+.left h1{
+    font-family: georgia,serif;
+    font-size: 40px;
+    font-weight: normal;
+    color: var(--text);
+    margin: 0;
+}
+.lef h3{
+    font-family: georgia,serif;
+    font-size: 20px;
+    font-weight: normal;
+    color: var(--text);
+    margin: 0;
+}
+.lef p{
+    font-size: 15px;
+    color: var(--text);
+    line-height: 1.5;
+}
+.lef img{
+    width: 50%;
+    height: 350px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    margin: 0;
+}
+.right{
+    width: 40%;
+    background-color: var(--color-primary);
+    color: var(--text);
+    padding: 50px 45px;
+    box-sizing: border-box;
+}
+.right h2{
+    text-align:  center;
+    font-size: 26px;
+    margin-bottom: 24px;
+}
+.right label{
+    display: block;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+.container{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: var(--color-secondary);
+    color: var(--text);
+    border: 1px soild var(--color-third);
+    box-sizing: border-box;
+}
+.remember{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.remember label{
+    margin-bottom: 0;
+    margin-left: 5px;
+}
+.right button{
+    width: 100%;
+    padding: 12px;
+    background-color: var(--color-secondary);
+    color: var(--text);
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.right .no-button:hover{
+    background-color: var(--color-third);
+}
+.right p{
+    text-align: center;
+    font-size: 12px;
+}
+.rigister{
+    text-align: center;
+    font-size: 12px;
+    margin-top: 30px;
+}
+.right .home{
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--text);
+    margin-top: 20px;
+}

@@ -1,0 +1,85 @@
+:root{
+    --main-color: #CE7F20;
+    --secondary-color: #EEDFC7;
+    --third-color: #607938;
+    --fourth-color: #533416;
+}
+
+.header-display{
+    background-color: var(--main-color);
+    display: grid;
+    grid-template-columns: auto minmax(140px,210px) 1fr ;
+    align-items: stretch;
+}
+.header-display-2{
+    background-color: var(--main-color);
+    display: grid;
+    grid-template-rows: 1fr auto;
+    align-self: stretch;
+    
+}
+.header-top{
+    border-bottom: 2px solid black;
+    padding-right: 10px;
+    border-right: 2px solid black;
+}
+.header-top-font{
+    font-size: 15pt;
+    color: black;
+    align-items: center;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    border-top: 2px solid black;
+}
+.header-bottom{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    border-bottom: 2px solid black;
+}
+.header-bottom-font{
+    font-size: 15pt;
+    color: black;
+    text-align: center;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    border-right: 2px solid black;
+    align-items:stretch;
+    height: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.header-logo-container{
+    background-color: var(--main-color);
+    display: flex;
+    width: 200px; 
+    height: 200px;
+    padding: 8px 0 0 20px;
+}
+.header-logo{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.header-font{ 
+    font-size: clamp(1.4rem, 3vw, 2.5rem);
+    line-height: 1.15;
+    align-content: left;
+    color: black;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    padding-right: 1rem;            
+    border-right: 2px solid black;  
+    margin: 0;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+
+    
+}
+.header-font-container{
+    display: flex;
+    align-items: stretch;
+    background-color: var(--main-color);
+    padding: 0;
+
+}
+
+

@@ -1,0 +1,90 @@
+:root{
+    --color-primary:#8B9A6E;
+    --color-secondary:#F7F2EB;
+    --color-third:#EAE2D6;
+    --color-fourth:#EEEEEE;
+    --text: #2F332B;
+}
+
+body{
+    background-color: var(--color-secondary);
+    margin: 0;
+    font-family: Arial, sans-serif; /*tìm font trên ggfont*/
+}
+
+.register-container{
+    background-color: #ffffff;
+    width: 400px;
+    margin: 60px auto 0;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--color-thirdth);
+}
+
+.register-container h2{
+    text-align: center;
+    color: var(--color-primary);
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.form-group{
+    margin-bottom: 16px;
+}
+
+.form-group label{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.form-group input{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    background-color: var(--color-secondary);
+    border: 1px solid var(--color-third);
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-group input:focus{
+    outline: none;
+    background-color: #ffffff;
+    border-color: var(--color-primary);
+}
+
+.button-submit{
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    background-color: var(--color-primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.button-submit:hover{
+    background-color: #76855A;
+}
+
+.switch-page{
+    text-align: center;
+    margin-top: 18px;
+    font-size: 14px;
+    color: #333333;
+}
+
+.switch-page a{
+    color: var(--color-primary);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.switch-page a:hover{
+    text-decoration: underline;
+}
