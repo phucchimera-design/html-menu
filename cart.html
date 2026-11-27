@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="decoration.css">
+    <link rel="icon" href="cart-icon.png" type="image/png" alt ="Cart Icon">         
+</head>
+<body>
+    <label for="search-book">Tìm kiếm sách đã mua:</label>
+    <input
+        type="search"
+        id="search-book"
+        placeholder="Nhập tên sách, tác giả..."
+        required
+        class="search-input"/>
+    <button type="submit"; class="search-button">Tìm kiếm</button>   
+    
+    
+    
+    <nav class="navbar">
+        <ul>
+            <tr>
+                        <li><a href=""><b>Tất cả Sách Đã Mua</b></a></li>
+                        <li><a href=""><b>Vận Chuyển</b></a></li>
+                        <li><a href="trangchu.html"><b>Tiếp Tục Mua Sắm</b></a></li>
+                        <li><a href=""><b>Hủy</b></a></li>
+            </tr>
+        </ul>
+    </nav>
+    <h2 class="h2">Đơn Hàng Đã Đặt</h2>
+    <br><br>
+    <div class ="all-item-container">
+        <div class="item-container">
+            <img class ="item-img" src="sach1.jpg">
+            <h1 class ="item-font"> Đắc Nhân Tâm</h1>
+            <h2 class="author-font"> Cale Carnegie </h2>
+            <h3 class="price-font">100.000đ</h3>
+            <h4 class="h4">Số Lượng: xx</h4>
+            <button type="button" class="put-back">Rút khỏi giỏ</button>
+        </div>
+        <div class="item-container">
+            <img class ="item-img" src="sach4.webp">
+            <h1 class="item-font"> Tuổi Trẻ Đáng Giá Bao Nhiêu</h1>
+            <h2 class="author-font"> Rosie Nguyễn</h2>
+            <h3 class="price-font">100.000đ</h3>
+            <h4 class="h4">Số Lượng: xx</h4>
+            <button type="button" class="put-back">Rút khỏi giỏ</button>
+        </div>
+        <div class="item-container">
+                <img class ="item-img" src="sach7.webp">
+                <h1 class="item-font"> Sapiens Lược Sử Loài Người</h1>
+                <h2 class="author-font">Yuval Noah Harari</h2>
+                <h3 class="price-font">100.000đ</h3>
+                <h4 class="h4">Số Lượng: xx</h4>
+                <button type="button" class="put-back">Rút khỏi giỏ</button>
+        </div>
+        
+<br><br>
+<div class="ship-box">
+    <p class="h2"; font-style="arial"><b>Vận chuyển:</b></p>
+    <label><input type="radio" name="ship" value="15000" checked> Giao thường (15.000đ)</label><br>
+    <label><input type="radio" name="ship" value="30000"> Giao nhanh (30.000đ)</label>
+    <p>Địa chỉ: <input type="text" placeholder="Nhập địa chỉ nhận sách..."></p>
+    <p>Phí ship: <span id="ship-fee">xxx.000đ</span></p>
+</div>
+<h2 class= "h2"> Tổng Thanh Toán</h2>
+    <div class="total-box" id="total-box">
+        <div class="total-row">
+            <span>Tiền sách:</span>
+            <span id="subtotal-price">xxxđ</span>
+        </div>
+
+        <div class="total-row">
+            <span>Phí vận chuyển:</span>
+            <span id="total-ship-fee">xxxđ</span>
+        </div>
+
+        <div class="total-row total-final">
+            <span>Tổng Thanh Toán:</span>
+            <strong id="final-total">xxxđ</strong>
+        </div>
+    </div>
+    <button type="button" class="pay-button">Thanh Toán</button>
+
+
+        
+</body>
+        
